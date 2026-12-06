@@ -45,7 +45,16 @@ Ultimately, we envision enero zapatista as a decentralized series of events wher
 
 Contact for more information: [contact\@postgrowth-futures.org](mailto:contact@postgrowth-futures.org)
 
-<iframe src="http://164.92.104.233:3838/mailing-list/" width="100%" height="600px" frameborder="0"></iframe>
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfsFlVo48veo2ZQrwHBMI4UbOBmmenVpb4msu_admmhXGLtfg/viewform?usp=dialog" width="100%" height="600px" frameborder="0"></iframe>
+<!--
+
+https://docs.google.com/forms/d/e/1FAIpQLSfsFlVo48veo2ZQrwHBMI4UbOBmmenVpb4msu_admmhXGLtfg/
+
+```{r echo=FALSE}
+knitr::include_app(
+  "http://164.92.104.233:3838/mailing-list/"
+)
+```
 
 
-
+-->
