@@ -14,6 +14,7 @@ website:
         - postgrowth-futurism.qmd
       - text: "Events"
         menu:
+        - enero-zapatista.qmd
         - cost-of-growth.qmd
         - malama-makua-screening.qmd
 
