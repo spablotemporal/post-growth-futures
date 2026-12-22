@@ -16,9 +16,6 @@ This January 2027, we will be celebrating the second edition of Enero Zapatista.
 
 [We are currently working on our events calendar, stay tunes for more updates!]{style="color:#600000;font-size:2em;face:bold;alignment:center"}
 
-
-
-
 ```{r}
 #| echo: false
 #| message: false
@@ -83,7 +80,7 @@ cal_df <- data.frame(
     calendarid = "2",
   title = "Another World Is Possible, film screening and printing",
   body = doRenderTags(tags$div(
-    tags$p("We will hist a screening and print making"),
+    tags$p("More details to come soon ..."),
     # tags$p(tags$a(href = 'https://theelementsofmutualaid.com', "More Information"))
   )),
   state = NA, attendees= NA, 
@@ -95,23 +92,23 @@ cal_df <- data.frame(
   color = "#50f090",
   borderColor = "#209020"
   ) |> 
-  # add_row(
-  #   ## WE WRITE OUR FUTURE -----------
-  #   calendarid = "2",
-  # title = "We write our futures: Son Jarocho Workshop",
-  # body = doRenderTags(tags$div(
-  #   tags$p("Son Jarocho workshop"),
-  #   # tags$p(tags$a(href = 'https://theelementsofmutualaid.com', "More Information"))
-  # )),
-  # state = NA, attendees= NA, 
-  # start = ymd_hm("2027-01-16 14:00", tz = "America/Los_Angeles"),
-  # end = ymd_hm("2027-01-16 17:00", tz = "America/Los_Angeles"),
-  # category = "time",
-  # location = "Third space Art collective, 17 Arboretum Drive, Unit C, Davis, CA 95616",
-  # backgroundColor = "#202020",
-  # color = "#50f090",
-  # borderColor = "#209020"
-  # ) |> 
+  add_row(
+    ## WE WRITE OUR FUTURE -----------
+    calendarid = "2",
+  title = "We write our futures: Son Jarocho workshop",
+  body = doRenderTags(tags$div(
+    tags$p("More details to come soon ..."),
+    # tags$p(tags$a(href = 'https://theelementsofmutualaid.com', "More Information"))
+  )),
+  state = NA, attendees= NA,
+  start = ymd_hm("2027-01-16 14:00", tz = "America/Los_Angeles"),
+  end = ymd_hm("2027-01-16 17:00", tz = "America/Los_Angeles"),
+  category = "time",
+  location = "Third space Art collective, 17 Arboretum Drive, Unit C, Davis, CA 95616",
+  backgroundColor = "#202020",
+  color = "#50f090",
+  borderColor = "#209020"
+  ) |>
   data.frame()
   
 
