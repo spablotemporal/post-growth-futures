@@ -12,7 +12,127 @@ For more than 20 years, during the month of January San Diego has celebrated Ene
 
 This January 2027, we will be celebrating the second edition of Enero Zapatista. We envision Davis as the center of the celebration since it is where we have access to spaces and we can build on what we already did for the first edition, but we want to extend the invitation to other collectives in the Sacramento valley area to help us host events across the month of January.  We are hoping to create spaces to learn together more about the movement through culture and mutual aid. We are currently in the planing stages of the events, some of which are still in the process of finding a venue and dates. We want Enero Zapatista to be a coordinated event across California, during the process we will be in communication with the organizers in the Bay area and San Diego to work together on the theme for the event, calendar and educational aspects.
 
+# Calendar
+
 [We are currently working on our events calendar, stay tunes for more updates!]{style="color:#600000;font-size:2em;face:bold;alignment:center"}
+
+
+
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+library(toastui)
+library(dplyr)
+library(lubridate)
+library(htmltools)
+# cal_df <- cal_demo_data() # Example calendar
+
+cal_df <- data.frame(
+  calendarid = "1",
+  title = "Another Future Is Possible",
+  body = doRenderTags(tags$div(
+    tags$p("Inspired by the popular Zapatista 🐌 phrase “otro mundo es posible”, the theme for this show is to invite you to think about alternative narratives about the future and rejecting all of those technofacist dystopias."),
+    tags$p("Think about those utopian futures, such as solar punk, degrowth, ecogoth! Let’s start the year with reclaiming narratives about the future and dreaming together ✨"),
+    tags$p(tags$a(href = 'https://www.instagram.com/p/Dgp5gCrBDKd/', "More Information"))
+  )),
+  state = NA, attendees= NA, 
+  start = ymd_hm("2027-01-08 18:00", tz = "America/Los_Angeles"),
+  end = ymd_hm("2027-01-08 21:00", tz = "America/Los_Angeles"),
+  category = "time",
+  location = "Third space Art collective, 17 Arboretum Drive, Unit C, Davis, CA 95616",
+  backgroundColor = "#202020",
+  color = "#50f090",
+  borderColor = "#209020"
+) |> # Postgrowth Futurism Game night
+  add_row(
+    calendarid = "2",
+  title = "Postgrowth Futurism: collective world building board game night",
+  body = doRenderTags(tags$div(
+    tags$p("Join us for a board game night! We will have a session for playing world building games. We will feature the board game Postgrowth Futurism, which is a collective imagination card game that invites us to evoke a brighter future past the Capitalocene. We will have a short session to talk about the role of games in collective world building featuring artists, organizers and cultural workers involved in the movement."),
+    tags$p(tags$a(href = 'https://www.postgrowth-futures.org/postgrowth-futurism.html', "More Information"))
+  )),
+  state = NA, attendees= NA, 
+  start = ymd_hm("2027-01-12 18:00", tz = "America/Los_Angeles"),
+  end = ymd_hm("2027-01-12 21:00", tz = "America/Los_Angeles"),
+  category = "time",
+  location = "Third space Art collective, 17 Arboretum Drive, Unit C, Davis, CA 95616",
+  backgroundColor = "#202020",
+  color = "#50f090",
+  borderColor = "#209020"
+  ) |> # From Mutual Aid to Autonomy, the path towards collective liberation
+  # add_row(
+  #   calendarid = "2",
+  # title = "From Mutual Aid to Autonomy, the path towards collective liberation",
+  # body = doRenderTags(tags$div(
+  #   tags$p("Screening and discussion of the documentary series The Elements of Mutual Aid. This is a 4 part series exploring the history and values of liberatory mutual aid. We will host a screening of the first part of the series and a discussion about the role mutual aid plays in the path towards collective liberation."),
+  #   tags$p(tags$a(href = 'https://theelementsofmutualaid.com', "More Information"))
+  # )),
+  # state = NA, attendees= NA, 
+  # start = ymd_hm("2027-01-12 18:00", tz = "America/Los_Angeles"),
+  # end = ymd_hm("2027-01-12 21:00", tz = "America/Los_Angeles"),
+  # category = "time",
+  # location = "Third Space Davis",
+  # backgroundColor = "#202020",
+  # color = "#50f090",
+  # borderColor = "#209020"
+  # ) |> 
+  add_row(
+    ## MARCOS SCREENING ------------
+    calendarid = "2",
+  title = "Another World Is Possible, film screening and printing",
+  body = doRenderTags(tags$div(
+    tags$p("We will hist a screening and print making"),
+    # tags$p(tags$a(href = 'https://theelementsofmutualaid.com', "More Information"))
+  )),
+  state = NA, attendees= NA, 
+  start = ymd_hm("2027-01-23 14:00", tz = "America/Los_Angeles"),
+  end = ymd_hm("2027-01-23 17:00", tz = "America/Los_Angeles"),
+  category = "time",
+  location = "Taller de Arte Nuevo Manecer",
+  backgroundColor = "#202020",
+  color = "#50f090",
+  borderColor = "#209020"
+  ) |> 
+  # add_row(
+  #   ## WE WRITE OUR FUTURE -----------
+  #   calendarid = "2",
+  # title = "We write our futures: Son Jarocho Workshop",
+  # body = doRenderTags(tags$div(
+  #   tags$p("Son Jarocho workshop"),
+  #   # tags$p(tags$a(href = 'https://theelementsofmutualaid.com', "More Information"))
+  # )),
+  # state = NA, attendees= NA, 
+  # start = ymd_hm("2027-01-16 14:00", tz = "America/Los_Angeles"),
+  # end = ymd_hm("2027-01-16 17:00", tz = "America/Los_Angeles"),
+  # category = "time",
+  # location = "Third space Art collective, 17 Arboretum Drive, Unit C, Davis, CA 95616",
+  # backgroundColor = "#202020",
+  # color = "#50f090",
+  # borderColor = "#209020"
+  # ) |> 
+  data.frame()
+  
+
+
+
+# ex_data <- cal_demo_data()
+calendar(
+  cal_df, view = "month",
+  defaultDate = as.Date("2027-02-01"),
+  useDetailPopup = T
+) %>%
+  cal_theme(
+    common.border = "2px solid #E5E9F0",
+    common.backgroundColor = "#2E3440",
+    common.holiday.color = "#88C0D0",
+    common.saturday.color = "#88C0D0",
+    common.dayname.color = "#ECEFF4",
+    common.today.color = "#333",
+    month.dayname.borderLeft = "2px solid #E5E9F0"
+  )
+```
 
 ---
 
